@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Banking Microservice Demo
 
 Spring Boot REST API for a simplified banking domain (users, accounts, transfers).  
@@ -33,3 +34,6 @@ On startup, an in-memory admin user is created (admin/admin). Replace with DB us
 ---
 
 > For demo/portfolio purposes. Not for production usage without hardening.
+=======
+# banking-microservice-demo
+>>>>>>> 6496d25106021e9121a7a5c6013f067ebde3a0a6
